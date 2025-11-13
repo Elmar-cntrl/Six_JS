@@ -65,7 +65,6 @@ function toggleFullscreen() {
     }
 }
 
-// кнопки
 document.getElementById('next').onclick = function() { stopAuto(); nextSlide(); };
 document.getElementById('prev').onclick = function() { stopAuto(); prevSlide(); };
 document.getElementById('first').onclick = function() { stopAuto(); firstSlide(); };
@@ -73,6 +72,5 @@ document.getElementById('last').onclick = function() { stopAuto(); lastSlide(); 
 document.getElementById('play').onclick = function() { if (timer) stopAuto(); else startAuto(); };
 document.getElementById('fullscreen').onclick = function() { toggleFullscreen(); };
 
-// инициализация
 createDots();
 showSlide(0);

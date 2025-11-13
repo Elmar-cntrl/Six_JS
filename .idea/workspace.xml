@@ -5,14 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="d87e2c82-8f89-49e4-aaa9-ef62d625c843" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/img/img1.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/img/img2.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/img/img3.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/img/img4.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/img/img5.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/index.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/index.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -42,6 +36,7 @@
     "DefaultHtmlFileTemplate": "HTML File",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
     "git-widget-placeholder": "main",
     "node.js.detected.package.eslint": "true",
@@ -71,7 +66,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1763050416623</updated>
-      <workItem from="1763050418149" duration="693000" />
+      <workItem from="1763050418149" duration="1611000" />
     </task>
     <servers />
   </component>
